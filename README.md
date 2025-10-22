@@ -1,4 +1,4 @@
-# 🎥 YouTube Live Streamer (Gradio + FFmpeg)
+# 🎥 YouTube Live Streamer (FFmpeg)
 
 Aplikasi web sederhana untuk **streaming langsung ke YouTube Live** dengan fitur:
 
@@ -34,4 +34,9 @@ pip install -r requirements.txt
 sudo apt install ffmpeg
 
 # macOS
+
+## .> Running
+
+```bash
+python app.py
 brew install ffmpeg
